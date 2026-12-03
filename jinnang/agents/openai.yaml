@@ -1,0 +1,4 @@
+interface:
+  display_name: "锦囊"
+  short_description: "卡住时挑选适合眼前局面的提示词，按任务改写后由你决定用哪条"
+  default_prompt: "打开 $jinnang，根据我们刚才遇到的问题，给我几个可以选的锦囊。"

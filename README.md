@@ -20,6 +20,10 @@ Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@ji
 
 ## Featured Skill
 
+### [Jinnang · 锦囊](jinnang/README.en.md)
+
+Stuck on the same bug after three attempts? Ask to open Jinnang. It offers a few of its 15 prompts, shows how each would read for your task, and waits for your choice.
+
 ### [Learning Coach](learning-coach/README.md)
 
 Optional guided learning in four modes: a time-boxed task, mistake-focused practice, a personal route, or a knowledge-gap check. Chinese instructions; no bundled executables. Teaching effectiveness is not empirically established.

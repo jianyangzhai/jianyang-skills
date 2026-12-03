@@ -20,6 +20,10 @@ npx skills add https://github.com/jianyangzhai/jianyang-skills --skill kindle-eb
 
 ## 首个 Skill
 
+### [锦囊](jinnang/README.md)
+
+同一个 bug 改了三轮还在？说一句“打开锦囊”，AI 会从 15 条提示词里挑出几条，把它们改写成针对眼前问题的问法。你可以选一个、组合几个，或再改一句。
+
 ### [学习教练](learning-coach/README.zh-CN.md)
 
 先提供四种备选，再按选择带练：限时入门、易错题练习、个人学习路线和知识漏洞检查。中文指令，无可执行依赖；尚无学习效果实验数据。
