@@ -22,7 +22,7 @@ Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@ji
 
 ### [Jinnang · 锦囊](jinnang/README.en.md)
 
-Stuck on the same bug after three attempts? Ask to open Jinnang. It offers a few of its 15 prompts, shows how each would read for your task, and waits for your choice.
+I kept saving good prompts and forgetting them three fixes into the same bug. Jinnang takes its name from the three brocade pouches Zhuge Liang gave Zhao Yun in *Romance of the Three Kingdoms*. Say “打开锦囊” (“open the pouch”) and your assistant picks a few of its 15 prompts, rewrites them for the problem in front of you, and lets you choose.
 
 ### [Learning Coach](learning-coach/README.md)
 

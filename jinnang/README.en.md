@@ -2,12 +2,18 @@
 
 [中文](README.md) · [All 15 prompts](SKILL.md)
 
-Two fixes in, and the same bug keeps coming back? Type `/jinnang` in the conversation where you're working. Your assistant suggests 2–4 ways to approach the problem and shows both the base prompt and a version tailored to your case. Pick one, combine a few, edit the wording, or suggest a direction of your own. The assistant acts once you confirm the wording and scope.
+In *Romance of the Three Kingdoms*, Zhuge Liang gives Zhao Yun three brocade pouches to take with him. Each holds a set of instructions. Only when the moment comes to open one does he find out what to do next. I borrowed the name *jinnang* (锦囊, “brocade pouch”) for a collection of prompts I want close at hand when I get stuck.
 
-Jinnang was inspired by prompts from 数字生命卡兹克 (Khazix). Jianyang Zhai designed the workflow for opening the collection on request and choosing the wording together. He also rewrote the prompts for this public edition. [Khazix's ten prompts for working with agents](https://x.com/Khazix0918/status/2122268349707219333)
+Good prompts are easy to bookmark. Remembering which one to use after my coding assistant and I have “fixed” the same bug for the third time is another matter. As models get better, I think this is one of the moments when a question from a human can still change the outcome. 数字生命卡兹克 (Khazix) inspired me with a set of ten prompts for working with agents. I wanted a way to pull up the one that fits the problem in front of me. When I find another prompt worth keeping, I can add it to the collection. [Khazix's original post](https://x.com/Khazix0918/status/2122268349707219333)
+
+I say this in the same conversation, replacing XX with whatever has us stuck.
+
+> 我们当前的困难是 XX，打开锦囊
+
+The assistant offers 2–4 options. For each one, I see the base prompt alongside a rewrite that names the bug, the evidence, or the fix we've already tried. I can pick one, combine several, change the wording, or give it my own direction. It proceeds once I confirm what I want it to do.
 
 <!-- attribution:start -->
-Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@jianyangzhai](https://github.com/jianyangzhai) · [jianyang-skills](https://github.com/jianyangzhai/jianyang-skills)
+Built and maintained by [jianyang](https://github.com/jianyangzhai) · [jianyang-skills](https://github.com/jianyangzhai/jianyang-skills)
 <!-- attribution:end -->
 
 ## Install
@@ -16,7 +22,7 @@ Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@ji
 DISABLE_TELEMETRY=1 npx skills add https://github.com/jianyangzhai/jianyang-skills --skill jinnang
 ```
 
-You can also say “打开锦囊” to open the collection. The instructions are in Chinese and cover writing, research, and decisions as well as coding. Ask to see all the prompts if you'd like to make your own selection.
+You can also type `/jinnang`. The instructions are in Chinese and cover writing, research, and decisions as well as coding. Ask to see the full collection if you want to browse.
 
 ## When one click exports two files
 

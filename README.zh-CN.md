@@ -22,7 +22,7 @@ npx skills add https://github.com/jianyangzhai/jianyang-skills --skill kindle-eb
 
 ### [锦囊](jinnang/README.md)
 
-同一个 bug 改了三轮还在？说一句“打开锦囊”，AI 会从 15 条提示词里挑出几条，把它们改写成针对眼前问题的问法。你可以选一个、组合几个，或再改一句。
+好提示词收藏起来容易，跟 AI 死磕一个 bug 的时候，却想不起该掏哪一句。受诸葛亮交给赵云的三个锦囊启发，我把提示词和「什么时候该用它」装进了这个 Skill。说一句「打开锦囊」，让 AI 从 15 条里挑几条，按眼前的任务改好，交给你选。
 
 ### [学习教练](learning-coach/README.zh-CN.md)
 

@@ -3,7 +3,7 @@ name: jinnang
 description: 用户说“打开锦囊”“开个锦囊”、/jinnang 或 $jinnang 时，结合眼前的卡点推荐 2–4 条提示词，列出基础版与现场改写版，供用户挑选、组合或修改，确认后执行。适合 AI 编程、写作、研究和决策中的僵局。仅讨论或介绍锦囊时无需启动。
 license: MIT
 metadata:
-  author: Jianyang Zhai
+  author: jianyang
   homepage: https://github.com/jianyangzhai/jianyang-skills
   source: https://github.com/jianyangzhai/jianyang-skills/tree/main/jinnang
   version: "1.0.0"
