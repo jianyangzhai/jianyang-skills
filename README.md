@@ -20,6 +20,10 @@ Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@ji
 
 ## Featured Skill
 
+### [Dream Memory Wiki](dream-memory-wiki/README.md)
+
+Turn scattered decisions, corrections and delivery records into a current wiki page with links back to the evidence. Try a synthetic nursery trial to see how the workflow distinguishes approval, installation and inspection.
+
 ### [Jinnang · 锦囊](jinnang/README.en.md)
 
 I kept saving good prompts and forgetting them three fixes into the same bug. Jinnang takes its name from the three brocade pouches Zhuge Liang gave Zhao Yun in *Romance of the Three Kingdoms*. Say “打开锦囊” (“open the pouch”) and your assistant picks a few of its 15 prompts, rewrites them for the problem in front of you, and lets you choose.

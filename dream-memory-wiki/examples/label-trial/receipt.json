@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "topic": "wiki/topics/label-trial.md",
+      "source": "wiki/sources/discussion.md",
+      "raw": "raw/discussion.md",
+      "sha256": "186de609f011ac5c67e38ef8396411968e6c4da959747f4c45721b83aca58a9a",
+      "quote": "No material has been selected yet."
+    },
+    {
+      "topic": "wiki/topics/label-trial.md",
+      "source": "wiki/sources/decision.md",
+      "raw": "raw/decision.md",
+      "sha256": "be03d668468fbbb16a440dda806557c4164000d7eb3c74768b3974ce5e9da511",
+      "quote": "Use waterproof labels on the north bed only."
+    },
+    {
+      "topic": "wiki/topics/label-trial.md",
+      "source": "wiki/sources/installation.md",
+      "raw": "raw/installation.md",
+      "sha256": "d12292324c6d0609d45e58312260e56d29fd978531c435bc83aa12c9e83086a4",
+      "quote": "Installed three waterproof labels on the north bed."
+    }
+  ]
+}

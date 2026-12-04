@@ -20,6 +20,10 @@ npx skills add https://github.com/jianyangzhai/jianyang-skills --skill kindle-eb
 
 ## 首个 Skill
 
+### [Dream · 增量记忆整理](dream-memory-wiki/README.zh-CN.md)
+
+把分散在对话和交付记录里的决定、纠正与后续合并到现有知识库。可以先用虚构的苗圃试验，练习区分“同意做”“已经装好”和“效果已验证”。
+
 ### [锦囊](jinnang/README.md)
 
 好提示词收藏起来容易，跟 AI 死磕一个 bug 的时候，却想不起该掏哪一句。受诸葛亮交给赵云的三个锦囊启发，我把提示词和「什么时候该用它」装进了这个 Skill。说一句「打开锦囊」，让 AI 从 15 条里挑几条，按眼前的任务改好，交给你选。
