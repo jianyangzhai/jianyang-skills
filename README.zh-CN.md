@@ -26,7 +26,7 @@ npx skills add https://github.com/jianyangzhai/jianyang-skills --skill kindle-eb
 
 ### [锦囊](jinnang/README.md)
 
-好提示词收藏起来容易，跟 AI 死磕一个 bug 的时候，却想不起该掏哪一句。受诸葛亮交给赵云的三个锦囊启发，我把提示词和「什么时候该用它」装进了这个 Skill。说一句「打开锦囊」，让 AI 从 15 条里挑几条，按眼前的任务改好，交给你选。
+好提示词收藏起来容易，跟 AI 死磕一个 bug 的时候，却想不起该掏哪一句。受诸葛亮交给赵云的三个锦囊启发，我把提示词和「什么时候该用它」装进了这个 Skill。说一句「打开锦囊」，让 AI 从 18 条里挑几条，按眼前的任务改好，交给你选。
 
 ### [学习教练](learning-coach/README.zh-CN.md)
 

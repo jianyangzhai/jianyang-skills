@@ -26,7 +26,7 @@ Turn scattered decisions, corrections and delivery records into a current wiki p
 
 ### [Jinnang · 锦囊](jinnang/README.en.md)
 
-I kept saving good prompts and forgetting them three fixes into the same bug. Jinnang takes its name from the three brocade pouches Zhuge Liang gave Zhao Yun in *Romance of the Three Kingdoms*. Say “打开锦囊” (“open the pouch”) and your assistant picks a few of its 15 prompts, rewrites them for the problem in front of you, and lets you choose.
+I kept saving good prompts and forgetting them three fixes into the same bug. Jinnang takes its name from the three brocade pouches Zhuge Liang gave Zhao Yun in *Romance of the Three Kingdoms*. Say “打开锦囊” (“open the pouch”) and your assistant picks a few of its 18 prompts, rewrites them for the problem in front of you, and lets you choose.
 
 ### [Learning Coach](learning-coach/README.md)
 

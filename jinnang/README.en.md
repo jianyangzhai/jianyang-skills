@@ -1,6 +1,6 @@
 # 锦囊 (Jinnang)
 
-[中文](README.md) · [All 15 prompts](SKILL.md)
+[中文](README.md) · [All 18 prompts](SKILL.md)
 
 In *Romance of the Three Kingdoms*, Zhuge Liang gives Zhao Yun three brocade pouches to take with him. Each holds a set of instructions. Only when the moment comes to open one does he find out what to do next. I borrowed the name *jinnang* (锦囊, “brocade pouch”) for a collection of prompts I want close at hand when I get stuck.
 
@@ -49,5 +49,7 @@ Choose the closest group and add a name, a base prompt the assistant can act on,
 - Prompt 13 asks the assistant to surface conflicting evidence. Related reading comes from Google AI's research on context drift. [Google AI](https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph)
 - Prompt 14 asks for a handoff note for the next conversation. Related reading comes from OpenRouter's analysis of long contexts. [OpenRouter](https://openrouter.ai/blog/tutorials/context-rot/)
 - Prompt 15, working on independent parts and bringing back conclusions, was inspired by dynamic workflows shared by @adocomplete. [Original post](https://x.com/adocomplete/status/2127799202994405826)
+- Prompt 16, asking one question at a time, and prompt 18, running a small test in place of more deliberation, were inspired by the Socratic questioning and minimal experiment prompts in Khazix's twelve everyday prompts. The public edition rewrites them. [Original article](https://x.com/Khazix0918/article/2090726395035156964)
+- Prompt 17, making both sides as strong as they can be, was inspired by Khazix's two-sided steelman prompt. The public edition rewrites it. [Original post](https://x.com/Khazix0918/status/2089514899504607342)
 
 The MIT license covers only this project's implementation and documentation. External works retain their respective rights. [License](LICENSE)
