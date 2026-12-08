@@ -22,7 +22,7 @@ npx skills add https://github.com/jianyangzhai/jianyang-skills --skill kindle-eb
 
 ### [Dream · 增量记忆整理](dream-memory-wiki/README.zh-CN.md)
 
-把分散在对话和交付记录里的决定、纠正与后续合并到现有知识库。可以先用虚构的苗圃试验，练习区分“同意做”“已经装好”和“效果已验证”。
+会话之间的记忆整理：接入新对话，对照原话纠正旧页面，加强页面之间的连接，让以后查得更快。每轮留一页回顾，删除、合并这类改动先问你。可以先用虚构的苗圃试验，练习区分“同意做”“已经装好”和“效果已验证”。
 
 ### [锦囊](jinnang/README.md)
 

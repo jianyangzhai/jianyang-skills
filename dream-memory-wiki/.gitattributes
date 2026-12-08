@@ -1,0 +1,3 @@
+# Raw records are fingerprinted byte for byte. Line-ending conversion would change their SHA-256.
+* text=auto eol=lf
+examples/**/raw/** -text

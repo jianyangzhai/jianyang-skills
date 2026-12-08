@@ -1,17 +1,32 @@
 # 练习：苗圃的标签试验
 
-这是为公开版编写的虚构案例。A 是起点，B 和 C 是后来才到的两份证据。要独立练习，可先只看 [A](raw/discussion.md)、[B](raw/decision.md)、[C](raw/installation.md)，写出一段现状和一条仍然未知的事，再对照[主题页](wiki/topics/label-trial.md)。
+这是一个虚构案例。原件是英文，因为随包的测试用它做固定样本。
 
-| 下一次提问 | 去哪里核实 | 可以得出什么 |
+`raw/` 里有三份先后到达的记录：[A 讨论](raw/discussion.md)、[B 决定](raw/decision.md)、[C 安装单](raw/installation.md)。想独立练习，先只读这三份，写出一段当前状态和一件仍然未知的事，再对照[事项页](wiki/topics/label-trial.md)。
+
+| 下一次提问 | 怎么走 | 能得出什么 |
 |---|---|---|
-| 北侧现在用哪种标签，已经装了吗？ | 索引 → 主题 → 安装单 | 已装三块防水标签。 |
-| 谁同意南侧也换掉？ | 主题 → 决定原话 → 搜索全部三份虚构原件 | 只批准北侧，南侧决定留待试验后。 |
-| 淋雨后效果好吗？ | 主题 → 安装单，查有无后续观察 | 现有记录只到安装，效果未知。 |
+| 北侧现在用哪种标签，装了吗？ | 索引 → 事项页 → 安装单 | 已装三块防水标签 |
+| 谁同意南侧也换掉？ | 事项页 → 决定的原话 | 没有人同意。只批准了北侧，南侧等试验后再定 |
+| 淋雨后效果好吗？ | 事项页 → 安装单 | 现有记录只到安装，效果未知 |
 
-从 Skill 目录执行以下只读检查。预期输出为 `{"verified_chains": 3}`（空白格式可能不同）。
+这个例子只有"接新"。真实的库里，下一次 Dream 还会养旧，例如雨后检查的记录到达时，更新当前状态，并把"安装不等于验收"提炼成一张规则页。
+
+## 运行检查
+
+在 Skill 目录执行（Windows 上用 `python`）：
 
 ```sh
+python3 scripts/verify_chain.py lint examples/label-trial
 python3 scripts/verify_chain.py verify examples/label-trial examples/label-trial/receipt.json
 ```
 
-另在临时副本中试着改掉安装单的数量，原回执应报指纹变化；只移除主题页到决定来源的链接，应报来源链断开。这些是可重复的完整性检查。三道练习题考查如何解释证据，不用作真实用户效用数据。
+`lint` 应该报告 errors 和 warnings 全空，2 个页面，3 份原件都被引用。`verify` 应该输出 `{"verified_citations": 3}`。
+
+想看检查怎样失败，把这个目录复制一份再改：
+
+- 改掉安装单里的数量：`lint` 报 `raw_changed`，`verify` 报指纹变化。
+- 把事项页里指向决定的链接删掉：`verify` 报页面没有链接到声明的原件。
+- 在 `wiki/topics/` 里新建一张没人链接的页面：`lint` 报 `orphan_pages`。
+
+`lint` 输出里的 `wiki_to_raw_text_ratio` 在这里大于 1，因为三份原件加起来只有四百多字节。这个比值要等库长大以后才有参考价值。

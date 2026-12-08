@@ -22,7 +22,7 @@ Built and maintained by [Jianyang Zhai](https://github.com/jianyangzhai) · [@ji
 
 ### [Dream Memory Wiki](dream-memory-wiki/README.md)
 
-Turn scattered decisions, corrections and delivery records into a current wiki page with links back to the evidence. Try a synthetic nursery trial to see how the workflow distinguishes approval, installation and inspection.
+Sleep-time consolidation for a Karpathy-style memory wiki. Each run takes in new conversations, checks existing pages against the original records and strengthens the links between them, so later sessions find answers faster. One review page keeps you in the loop: deletions and merges wait for your answer. Try the synthetic nursery trial first.
 
 ### [Jinnang · 锦囊](jinnang/README.en.md)
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Dream · 记忆整理"
-  short_description: "将新证据接回已有知识，保留判断变化、事件后续和可检索的来源链"
-  default_prompt: "用 $dream-memory-wiki 整理我指定的资料和知识库，先核对原话与旧状态，再验证下一次提问能否找回证据。"
+  short_description: "会话之间整理记忆 wiki：接入新对话，修正并连接旧页面，结论可回到原话"
+  default_prompt: "用 $dream-memory-wiki 对我指定的知识库做一次 Dream：先接入上次之后的新对话，再养护一片旧页面，最后体检并写 log。"
